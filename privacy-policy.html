@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AnimeWall</title>
+  <meta name="description" content="AnimeWall Privacy Policy">
+  <style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  color: #1b1724;
+  background: #f6f3ee;
+}
+a { color: #5b21b6; }
+header, main, footer { max-width: 46rem; margin: 0 auto; padding: 1.5rem; }
+header { padding-top: 2.5rem; }
+h1, h2 { font-family: system-ui, -apple-system, sans-serif; line-height: 1.25; }
+h1 { font-size: 2rem; margin-bottom: 0.35rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+.updated { color: #6d28d9; font-weight: 600; }
+.placeholder {
+  display: inline-block;
+  background: #fde68a;
+  color: #78350f;
+  font-weight: 700;
+  padding: 0 0.25rem;
+}
+nav a { display: inline-block; margin: 0.35rem 1rem 0.35rem 0; }
+footer { color: #57534e; font-size: 0.95rem; border-top: 1px solid #ddd6fe; }
+@media (max-width: 40rem) {
+  h1 { font-size: 1.6rem; }
+  header, main, footer { padding: 1rem; }
+}
+@media (prefers-color-scheme: dark) {
+  body { background: #120e1b; color: #f5f3ff; }
+  a { color: #c4b5fd; }
+  .placeholder { background: #854d0e; color: #fef3c7; }
+  footer { border-top-color: #4c1d95; color: #c4b5fd; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <p><a href="#main">Skip to content</a></p>
+    <nav aria-label="Legal documents">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms and Conditions</a>
+      <a href="copyright-artwork-licensing-policy.html">Copyright, Artwork and Licensing Policy</a>
+    </nav>
+    <h1>Privacy Policy</h1>
+  </header>
+  <main id="main">
+<p class="updated">Last Updated: 9 December 2026</p>
+<p>This Privacy Policy describes how the AnimeWall Android application handles information. It is based on the current app source code, included software development kits, Android permissions, and Firebase configuration. It is not a description of features that are planned but not implemented.</p>
+<p>Application: AnimeWall Android package: `com.animewall.wallpapers` Operator type: Individual developer Country of operation: India Operator: Md.Gouse Mohiddin Privacy contact: `Gouse104v@gmail.com` Public policy URL: `<span class="placeholder">[INSERT YOUR PRIVACY POLICY URL]</span>` Website: Not available yet. Postal address: Not provided.</p>
+<p>The public policy URL in square brackets must be replaced after this policy is hosted at a public URL. A website is not available yet. A postal address is not provided.</p>
+<h2>1. Who this policy covers</h2>
+<p>This policy covers people who install and use the AnimeWall Android application.</p>
+<p>AnimeWall is operated by Md.Gouse Mohiddin, an individual developer in India. It does not currently provide end-user accounts or in-app sign-in. A separate Admin Dashboard exists for operators who manage wallpaper records. That dashboard is not an end-user feature. Administrator sign-in, uploads, and review tools are described only so users understand that ordinary app users do not upload artwork or create accounts.</p>
+<h2>2. Information stored on the device</h2>
+<p>AnimeWall stores the following information locally so the app can work:</p>
+<ul><li>Wallpaper identifiers that you mark as favorites.</li><li>Up to ten recent search terms.</li><li>Download records containing a wallpaper identifier, the local MediaStore location, and the time the file was saved.</li><li>Appearance settings, including the pure-black theme preference.</li><li>The date of the last user-initiated rating request, used only to avoid repeating the prompt too often.</li><li>Temporary thumbnail and original-image cache files.</li></ul>
+<p>This local information is not uploaded to AnimeWall&#x27;s Firebase database by the current Android user flow.</p>
+<p>You can remove favorites in the app, clear search history in Settings, and clear temporary cache in Settings. Downloaded wallpaper files are stored in shared Pictures storage and can be deleted with the device&#x27;s photo or file tools. Clearing cache does not delete downloaded wallpapers or favorites.</p>
+<h2>3. Android backup and device transfer</h2>
+<p>Android backup is enabled for AnimeWall. Depending on your device, Google account, Android version, and backup settings, Android may include some application preferences in cloud backup or device-to-device transfer.</p>
+<p>Downloaded wallpapers saved in `Pictures/AnimeWall` are ordinary user-visible media files, not temporary cache.</p>
+<h2>4. Firebase and technical information</h2>
+<p>When a network connection is available, AnimeWall initializes Firebase and requests active collection metadata and published wallpaper metadata from Cloud Firestore. Only wallpapers marked published are requested for display to users.</p>
+<p>Release builds use Firebase App Check with the Google Play Integrity provider to help confirm that backend requests come from an authentic app and device environment. Debug builds may use a Firebase App Check debug provider for local testing only.</p>
+<p>According to Firebase and Play Integrity documentation, these services may process technical information such as:</p>
+<ul><li>Operating-system version, device name, model, brand, and form factor.</li><li>App installer, Firebase software development kit names, and versions.</li><li>Firebase application identifiers and app version information.</li><li>App package name and signing-certificate information.</li><li>Play licence status and device or app integrity attestation information.</li><li>Integrity tokens and Firebase App Check tokens.</li><li>Internet Protocol address and ordinary network-request information needed to deliver and secure the service.</li></ul>
+<p>This information is used for app functionality, service operation, security, and abuse prevention. The current application does not use it for advertising or behavioral analytics.</p>
+<p>The Firebase Authentication, Cloud Storage, and Cloud Functions client libraries are included because the project also has an operator backend. The current production Android user flow does not offer account sign-in, does not upload your files, and does not invoke administrator Functions. If that changes, this policy and the Google Play Data Safety declaration must be updated before release.</p>
+<h2>5. Wallpaper images and network requests</h2>
+<p>AnimeWall may request thumbnails, original wallpaper images, and related metadata from Firebase or another HTTPS image host used by the published catalog.</p>
+<p>The receiving service necessarily receives ordinary network-request information, which can include the requesting Internet Protocol address, request time, HTTP client information, and the requested resource.</p>
+<p>AnimeWall does not upload your personal photos or device gallery through the current Android user experience.</p>
+<p>Image loading uses Coil and OkHttp over HTTPS. Production remote image addresses are accepted only when they use HTTPS.</p>
+<h2>6. Downloads, wallpaper application, clipboard, and sharing</h2>
+<p>When you download a wallpaper, AnimeWall saves it to `Pictures/AnimeWall` using Android MediaStore on supported Android versions. On Android 9 and older, the legacy storage permission is requested only when needed to save the selected wallpaper.</p>
+<p>The Set Wallpaper permission is used only when you choose to apply a wallpaper.</p>
+<p>When you choose Share, Android&#x27;s Sharesheet sends the selected wallpaper or app-sharing text to the destination you pick. That destination handles the shared information under its own terms and privacy policy. AnimeWall does not share through the Sharesheet automatically.</p>
+<p>When you tap the saved-location row in Settings, the text `Pictures/AnimeWall` is copied to the device clipboard. Other apps or the operating system may access clipboard content according to Android&#x27;s rules.</p>
+<h2>7. Google Play services</h2>
+<p>You can choose Rate Us. Before AnimeWall has a verified Play Store listing, the app shows a local pre-launch message. After publication is configured, the app may use the Google Play In-App Review interface or open the official Play Store listing.</p>
+<p>Google Play processes those user-initiated interactions under Google&#x27;s terms and privacy policy.</p>
+<h2>8. Advertising</h2>
+<p>AnimeWall does not include an advertising software development kit. Google AdMob is not integrated. There is no in-app advertising, no advertising identifier collection by AnimeWall, and no advertising consent form such as the Google User Messaging Platform.</p>
+<p>Because advertising is not implemented, this policy does not describe ad personalization, ad cookies, or ad-consent choices. If advertising is added later, this policy, the in-app screens, and the Google Play Data Safety declaration must be updated first.</p>
+<h2>9. Analytics and crash reporting</h2>
+<p>AnimeWall does not include Google Analytics for Firebase, Firebase Crashlytics, or Firebase Performance Monitoring. The app does not intentionally upload crash logs, analytics events, or performance traces.</p>
+<h2>10. Permissions</h2>
+<p>AnimeWall declares these permissions in its manifest:</p>
+<ul><li>Internet, used for Firestore, App Check, image loading, and Play services.</li><li>Set Wallpaper, used only after you choose that action.</li><li>Write external storage, limited to Android 9 and older, used only when saving a download.</li></ul>
+<p>The app does not request location, camera, microphone, contacts, notifications, calendar, SMS, call log, health, or broad all-files access. It does not request an advertising identifier permission.</p>
+<p>Merged Google Play and Firebase libraries may add ordinary network-state or Play-service permissions required by those libraries.</p>
+<h2>11. How information is shared</h2>
+<p>The current code does not sell user information and does not include advertising software development kits.</p>
+<p>Technical information may be processed by service providers needed to operate and protect the app, including Google Firebase, Google Play services, and Play Integrity. The publisher must verify the final production image-hosting provider and its subprocessors before public release.</p>
+<p>User-selected content may be transferred to another app when you explicitly use Android&#x27;s Sharesheet. AnimeWall does not automatically share favorites, search history, appearance settings, or download records with other users.</p>
+<h2>12. Admin Dashboard</h2>
+<p>Operators of the separate Admin Dashboard sign in with Firebase Authentication to manage wallpaper records, licence metadata, and uploads to Cloud Storage through Cloud Functions. Those tools are not available in the Android user interface.</p>
+<p>Administrator accounts, upload files, and licence evidence are operator records, not ordinary user accounts. End users of the Android app cannot upload artwork.</p>
+<h2>13. Retention</h2>
+<ul><li>Local preferences remain until you clear the relevant feature data, clear application data, or uninstall the app, subject to Android backup and restoration.</li><li>Temporary cache files remain until they are automatically evicted, cleared from Settings, application data is cleared, or the app is uninstalled.</li><li>Downloaded wallpapers remain in shared Pictures storage until you delete them.</li><li>Firebase, Play Integrity, and any production image host retain technical service information according to their applicable terms and configured retention settings.</li></ul>
+<p>AnimeWall does not currently maintain an end-user account database in the Android application.</p>
+<h2>14. Security</h2>
+<p>Production Firebase and image requests are intended to use encrypted HTTPS connections. Firebase App Check with Play Integrity is included to help prevent unauthorized backend access.</p>
+<p>No system can guarantee absolute security. Production Firebase rules, App Check enforcement, Storage configuration, and image-hosting behavior must be verified before release.</p>
+<h2>15. Children and target audience</h2>
+<p>AnimeWall is intended for a general audience. It is not specifically designed for children, and it is not offered as a children&#x27;s app.</p>
+<p>AnimeWall does not provide end-user accounts and does not knowingly collect personal information from children. If you believe a child has provided personal information through AnimeWall, contact `Gouse104v@gmail.com`.</p>
+<p>This statement reflects the publisher&#x27;s current target-audience decision. Complete the matching Google Play target-audience questionnaire before store submission. Do not submit AnimeWall under the Google Play Families Policy unless those additional requirements are completed.</p>
+<h2>16. Your choices and requests</h2>
+<p>You can:</p>
+<ul><li>Remove favorites.</li><li>Clear recent search history.</li><li>Clear temporary cache.</li><li>Delete downloaded wallpapers through device storage tools.</li><li>Clear AnimeWall application data or uninstall the app.</li><li>Control Android backup through device and Google account settings where supported.</li></ul>
+<p>Privacy or data requests: `Gouse104v@gmail.com`</p>
+<p>Because the current Android app has no end-user accounts, there is no in-app account-deletion workflow. This must be reassessed if user accounts are added.</p>
+<h2>17. Changes</h2>
+<p>This policy may be updated when AnimeWall&#x27;s features, software development kits, Firebase configuration, providers, or legal obligations change. The updated version and effective date should be published at `<span class="placeholder">[INSERT YOUR PRIVACY POLICY URL]</span>`.</p>
+<h2>18. Contact</h2>
+<p>Application: AnimeWall Operator type: Individual developer Country of operation: India Operator: Md.Gouse Mohiddin Email: `Gouse104v@gmail.com` Website: Not available yet. Postal address: Not provided.</p>
+<p>This policy describes current implemented behavior. It is not a warranty, a licence grant, or a guarantee of security or availability.</p>
+  </main>
+  <footer>
+    <p>AnimeWall legal document. Public policy URLs will be added after hosting. This page does not create a warranty, licence, or guarantee.</p>
+  </footer>
+</body>
+</html>
